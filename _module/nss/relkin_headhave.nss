@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName relkin_headhave
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 04/07/2003 13:48:24
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "OlegarsHead"))
+		return FALSE;
+
+	return TRUE;
+}

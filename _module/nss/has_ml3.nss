@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName has_ml3
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 2/9/2007 6:48:53 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "ML3"))
+		return FALSE;
+
+	return TRUE;
+}

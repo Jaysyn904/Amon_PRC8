@@ -1,0 +1,8 @@
+void main()
+{
+object oItemToTake1;
+oItemToTake1 = GetItemPossessedBy(OBJECT_SELF, "zq_item_01");
+DestroyObject(oItemToTake1);
+CreateItemOnObject("zq_item_01", OBJECT_SELF, 1);
+}
+

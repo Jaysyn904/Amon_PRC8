@@ -1,0 +1,19 @@
+//::///////////////////////////////////////////////
+//:: FileName over20
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 5/19/2007 2:01:30 PM
+//:://////////////////////////////////////////////
+int StartingConditional()
+{
+
+	// Restrict based on the player's class
+	int iPassed = 0;
+	if(GetHitDice(GetPCSpeaker()) >= 20)
+		iPassed = 1;
+	if(iPassed == 0)
+		return FALSE;
+
+	return TRUE;
+}

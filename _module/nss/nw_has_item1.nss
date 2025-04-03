@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName nw_has_item1
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 4/7/2007 11:04:32 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "nw_item1"))
+		return FALSE;
+
+	return TRUE;
+}

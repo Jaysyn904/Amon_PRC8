@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName has_blessing
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 1/4/2004 2:47:49 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "ChurchBlessing"))
+		return FALSE;
+
+	return TRUE;
+}

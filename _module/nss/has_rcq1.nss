@@ -1,0 +1,19 @@
+//::///////////////////////////////////////////////
+//:: FileName has RCQ1
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 9/10/2002 8:39:30 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+object oPC = GetPCSpeaker();
+
+if (GetItemPossessedBy(oPC, "RCQ1") == OBJECT_INVALID) return FALSE;
+
+        return FALSE;
+
+    return TRUE;
+}

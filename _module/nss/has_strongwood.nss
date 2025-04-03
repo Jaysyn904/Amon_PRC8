@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName has_strongwood
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 3/26/2005 9:17:10 AM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "StrongWood"))
+		return FALSE;
+
+	return TRUE;
+}

@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName questtoman
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 15/05/2003 16:58:03
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "Hraskiholysymbol"))
+		return FALSE;
+
+	return TRUE;
+}

@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName has_goldenkey
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 1/20/2005 11:14:47 AM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "GoldenKey"))
+		return FALSE;
+
+	return TRUE;
+}

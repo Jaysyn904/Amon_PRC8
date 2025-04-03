@@ -1,0 +1,19 @@
+//::///////////////////////////////////////////////
+//:: Name x2_def_onblocked
+//:: Copyright (c) 2001 Bioware Corp.
+//:://////////////////////////////////////////////
+/*
+    Default OnBlocked script
+*/
+//:://////////////////////////////////////////////
+//:: Created By: Keith Warner
+//:: Created On: June 11/03
+//:://////////////////////////////////////////////
+
+void main()
+{
+
+//:: Execute the default NPC OnBlocked script
+    ExecuteScript("nw_c2_defaulte", OBJECT_SELF);
+
+}

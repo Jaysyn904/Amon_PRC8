@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName ell_checkmurdocs
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 12/14/2003 7:24:17 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "MurazDocs"))
+		return FALSE;
+
+	return TRUE;
+}

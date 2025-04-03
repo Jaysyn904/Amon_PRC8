@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName has_expkeg
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 1/31/2004 7:06:02 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "ExplosiveKeg"))
+		return FALSE;
+
+	return TRUE;
+}

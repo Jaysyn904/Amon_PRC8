@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName has_foresteye
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 2/17/2006 10:28:20 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "ForestEye"))
+		return FALSE;
+
+	return TRUE;
+}

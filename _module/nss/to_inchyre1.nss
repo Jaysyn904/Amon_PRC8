@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName to_inchyre1
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 10/7/2004 6:35:00 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "AL5"))
+		return FALSE;
+
+	return TRUE;
+}

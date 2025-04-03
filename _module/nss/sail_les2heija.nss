@@ -1,0 +1,9 @@
+void main()
+{
+    // Remove some gold from the player
+    TakeGoldFromCreature(200, GetPCSpeaker(), TRUE);
+    object oPC = GetLastSpeaker();
+    object oTarget = GetWaypointByTag("HeijaDock");  //or whatever the tag is for your destination waypoint
+    AssignCommand(oPC, JumpToObject(oTarget));
+}
+

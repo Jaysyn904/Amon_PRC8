@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName sc_262
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 4/26/2003 6:25:27 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "recruitsarmor"))
+		return FALSE;
+
+	return TRUE;
+}

@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName has_bl4_2
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 6/1/2004 6:28:23 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "BL4"))
+		return FALSE;
+
+	return TRUE;
+}

@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName oilcan
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 5/22/2003 8:33:23 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "OilCan"))
+		return FALSE;
+
+	return TRUE;
+}

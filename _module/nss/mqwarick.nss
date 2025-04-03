@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName sc_259
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 4/26/2003 4:33:12 AM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+    // Make sure the PC speaker has these items in their inventory
+    if(!HasItem(GetPCSpeaker(), "mq5"))
+        return FALSE;
+
+    return TRUE;
+}

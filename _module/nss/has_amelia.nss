@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName has_amelia
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 4/2/2004 11:26:50 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "AmeliaEinhar"))
+		return FALSE;
+
+	return TRUE;
+}

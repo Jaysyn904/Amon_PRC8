@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName has_deputybadge
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 2/19/2006 9:00:48 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "DeputyBadge"))
+		return FALSE;
+
+	return TRUE;
+}

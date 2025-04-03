@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName has_samshead
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 9/27/2004 6:07:49 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "SamerefsHead"))
+		return FALSE;
+
+	return TRUE;
+}

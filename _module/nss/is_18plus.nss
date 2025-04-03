@@ -1,0 +1,19 @@
+//::///////////////////////////////////////////////
+//:: FileName is_18plus
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 1/17/2005 11:10:52 PM
+//:://////////////////////////////////////////////
+int StartingConditional()
+{
+
+	// Restrict based on the player's class
+	int iPassed = 0;
+	if(GetHitDice(GetPCSpeaker()) >= 18)
+		iPassed = 1;
+	if(iPassed == 0)
+		return FALSE;
+
+	return TRUE;
+}

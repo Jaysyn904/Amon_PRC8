@@ -1,0 +1,16 @@
+//::///////////////////////////////////////////////
+//:: FileName at_173
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 11/21/2002 12:10:34 AM
+//:://////////////////////////////////////////////
+void main()
+{
+    // Give the speaker the items
+    CreateItemOnObject("thunderbird", GetPCSpeaker(), 10);
+
+
+    // Remove some gold from the player
+    TakeGoldFromCreature(500, GetPCSpeaker(), TRUE);
+}

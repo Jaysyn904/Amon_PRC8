@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName has_kuotoahead
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 6/3/2007 12:43:01 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "kuotoahead"))
+		return FALSE;
+
+	return TRUE;
+}

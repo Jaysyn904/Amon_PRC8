@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName has_okorb
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 2/22/2009 12:57:24 AM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "okonatilorb"))
+		return FALSE;
+
+	return TRUE;
+}

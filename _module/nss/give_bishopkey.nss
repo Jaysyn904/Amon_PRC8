@@ -1,0 +1,16 @@
+//::///////////////////////////////////////////////
+//:: FileName give_bishopkey
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 2/26/2005 6:00:02 PM
+//:://////////////////////////////////////////////
+void main()
+{
+	// Give the speaker the items
+	CreateItemOnObject("bishopkey", GetPCSpeaker(), 1);
+
+
+	// Remove some gold from the player
+	TakeGoldFromCreature(5000, GetPCSpeaker(), TRUE);
+}

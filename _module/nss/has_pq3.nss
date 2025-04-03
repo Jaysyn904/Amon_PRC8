@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName has_pq3
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 1/31/2004 8:07:17 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "PQ3"))
+		return FALSE;
+
+	return TRUE;
+}

@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName hashurgatekey
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 5/29/2004 7:56:16 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "HurGateKey"))
+		return FALSE;
+
+	return TRUE;
+}

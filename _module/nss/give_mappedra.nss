@@ -1,0 +1,16 @@
+//::///////////////////////////////////////////////
+//:: FileName give_mappedra
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 4/7/2004 12:11:54 AM
+//:://////////////////////////////////////////////
+void main()
+{
+	// Give the speaker the items
+	CreateItemOnObject("di_map2dread_isl", GetPCSpeaker(), 1);
+
+
+	// Remove some gold from the player
+	TakeGoldFromCreature(25000, GetPCSpeaker(), TRUE);
+}

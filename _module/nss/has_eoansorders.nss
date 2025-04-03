@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName has_eoansorders
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 3/25/2005 11:11:53 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "EoansOrders"))
+		return FALSE;
+
+	return TRUE;
+}

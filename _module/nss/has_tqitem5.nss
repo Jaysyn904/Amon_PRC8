@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName has_tqitem5
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 1/8/2005 8:25:32 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "tq_item5"))
+		return FALSE;
+
+	return TRUE;
+}

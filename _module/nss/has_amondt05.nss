@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName has_amondt05
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 9/9/2005 6:36:48 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "AmonDT05"))
+		return FALSE;
+
+	return TRUE;
+}

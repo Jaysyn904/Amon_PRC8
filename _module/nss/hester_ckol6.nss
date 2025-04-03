@@ -1,0 +1,18 @@
+//::///////////////////////////////////////////////
+//:: FileName hester_ckol6
+//:://////////////////////////////////////////////
+//:://////////////////////////////////////////////
+//:: Created By: Script Wizard
+//:: Created On: 1/4/2004 2:27:06 PM
+//:://////////////////////////////////////////////
+#include "nw_i0_tool"
+
+int StartingConditional()
+{
+
+	// Make sure the PC speaker has these items in their inventory
+	if(!HasItem(GetPCSpeaker(), "OL6"))
+		return FALSE;
+
+	return TRUE;
+}
