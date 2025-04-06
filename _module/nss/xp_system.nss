@@ -2,7 +2,7 @@
 const int MAX_CHARACTER_LEVEL				= 60;	//:: Maximum character level
 const int MAX_PARTY_SIZE					= 12;	//:: Maximum party size for XP split
 const int LEVEL_DIFFERENCE_LIMIT			= 8;	//:: Max level difference within party
-const int XP_REWARD_CAP						= 4000; //:: Max per PC reward, after split
+const int XP_REWARD_CAP						= 800;	//:: Max per PC reward, after split
 
 const float BASE_XP_MULTIPIER				= 50.0;
 const float BONUS_XP_MODIFIER				= 5.0;
