@@ -4962,7 +4962,7 @@
   },
   "Mod_MinPerHour": {
     "type": "byte",
-    "value": 3
+    "value": 6
   },
   "Mod_Name": {
     "type": "cexolocstring",
@@ -5024,7 +5024,7 @@
   },
   "Mod_OnPlrGuiEvt": {
     "type": "resref",
-    "value": ""
+    "value": "mod_gui"
   },
   "Mod_OnPlrLvlUp": {
     "type": "resref",
@@ -5036,7 +5036,7 @@
   },
   "Mod_OnPlrTarget": {
     "type": "resref",
-    "value": "prc_onplaytarget"
+    "value": "hif_onplaytarget"
   },
   "Mod_OnPlrTileAct": {
     "type": "resref",
@@ -5346,6 +5346,21 @@
         "Name": {
           "type": "cexostring",
           "value": "PRC_CRAFT_DISABLE_craft_weapon_43"
+        },
+        "Type": {
+          "type": "dword",
+          "value": 1
+        },
+        "Value": {
+          "type": "int",
+          "value": 1
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Name": {
+          "type": "cexostring",
+          "value": "PRC_BIOWARE_INVISIBILITY"
         },
         "Type": {
           "type": "dword",
