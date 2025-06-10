@@ -4,7 +4,7 @@
 
 void main()
 {
-    object oPlayer = GetPCLevellingUp();
+/*     object oPlayer = GetPCLevellingUp();
     int nF_ID = 495;
 
     for (nF_ID; nF_ID <= 532; ++nF_ID){
@@ -15,6 +15,6 @@ void main()
                 a_XPSettingReset(oPlayer);
                 }
             else{}
-         }
+         } */
 }
 

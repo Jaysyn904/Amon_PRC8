@@ -9,5 +9,5 @@
 void main()
 {
     ExecuteScript("prc_levelup", OBJECT_SELF);
-    ExecuteScript("dev_crit_onlvlup", OBJECT_SELF);
+    //ExecuteScript("dev_crit_onlvlup", OBJECT_SELF);
 }
