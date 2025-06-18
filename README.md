@@ -10,6 +10,6 @@ The World of Amon at its heart is an epic love story. Players are invited to rig
 Players will journey over four continents and beyond to reunite the sundered lovers Amon and Alise. The free people of Aikolund hang by a thread, and players are awoken in hopes that they might aid them in their cause.
 
 ## Requirements
-* [PRC8](https://gitea.raptio.us/Jaysyn/PRC8/src/branch/main/Release)
+* [PRC8](https://gitea.raptio.us/Jaysyn/PRC8/releases)
 * [CEP 3](https://neverwintervault.org/project/nwnee/hakpak/combined/cep-3-community-expansion-pack)
 * [ACP v4.1](https://neverwintervault.org/project/nwnee/hakpak/alternate-combat-animations-pack-acp-41-hak-and-nit-automated-wizard-version)
