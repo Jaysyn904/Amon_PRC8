@@ -9,7 +9,7 @@
 //::                         for Knat's NBDE
 
 
-const int DMFI_DB_TYPE = DMFI_DB_TYPE_NBDE;
+const int DMFI_DB_TYPE = 2; //DMFI_DB_TYPE_NBDE;
 
 #include "nbde_inc"
 

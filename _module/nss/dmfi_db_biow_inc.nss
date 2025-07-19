@@ -15,7 +15,7 @@
 //::                         for Knat's NBDE
 
 
-const int DMFI_DB_TYPE =DMFI_DB_TYPE_BIOWARE;
+const int DMFI_DB_TYPE = 1; //DMFI_DB_TYPE_BIOWARE;
 
 void FlushDMFIPersistentData(string sDBName)
 {
