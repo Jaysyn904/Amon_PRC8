@@ -11,7 +11,8 @@ void main()
     // If not runnning normal or better AI then exit for performance reasons
     if (GetAILevel(OBJECT_SELF) == AI_LEVEL_VERY_LOW) return;
     object oCreature = OBJECT_SELF;
-    ExecuteScript("prc_npc_hb", oCreature);
+    //:: Disabled for World of Amon
+	//ExecuteScript("prc_npc_hb", oCreature);
     if(AI_DEBUG) ai_Debug("nw_c2_default1", "16", GetName(oCreature) + " Heartbeat." +
              " OnSpawn: " + IntToString(GetLocalInt(oCreature, AI_ONSPAWN_EVENT)));
     // We run our OnSpawn in the heartbeat so the creator can use the original

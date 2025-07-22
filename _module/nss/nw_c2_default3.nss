@@ -17,7 +17,8 @@
 void main()
 {
     object oCreature = OBJECT_SELF;
-    ExecuteScript("prc_npc_combat", oCreature);
+	//:: Disabled for World of Amon
+    //ExecuteScript("prc_npc_combat", oCreature);
     if(AI_DEBUG) ai_Debug("nw_c2_default3", "20", GetName(oCreature) + " ends combat round." +
                  " Current action: " + IntToString(GetCurrentAction(oCreature)));
     if(GetSpawnInCondition(NW_FLAG_END_COMBAT_ROUND_EVENT))

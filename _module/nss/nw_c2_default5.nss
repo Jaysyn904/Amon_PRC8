@@ -10,7 +10,8 @@
 void main()
 {
     object oCreature = OBJECT_SELF;
-    ExecuteScript("prc_npc_physatt", oCreature);
+    //:: Disabled for World of Amon
+	//ExecuteScript("prc_npc_physatt", oCreature);
     object oAttacker = GetLastAttacker(oCreature);
     if(AI_DEBUG) ai_Debug("nw_c2_default5", "14", GetName(oCreature) + " was attacked by " +
                  GetName(oAttacker) + ".");
