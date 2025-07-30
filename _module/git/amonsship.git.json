@@ -138,7 +138,7 @@
         },
         "ChallengeRating": {
           "type": "float",
-          "value": 757.0
+          "value": 829.0
         },
         "ClassList": {
           "type": "list",
@@ -795,21 +795,6 @@
                     "__struct_id": 3,
                     "Spell": {
                       "type": "word",
-                      "value": 141
-                    },
-                    "SpellFlags": {
-                      "type": "byte",
-                      "value": 1
-                    },
-                    "SpellMetaMagic": {
-                      "type": "byte",
-                      "value": 0
-                    }
-                  },
-                  {
-                    "__struct_id": 3,
-                    "Spell": {
-                      "type": "word",
                       "value": 169
                     },
                     "SpellFlags": {
@@ -826,6 +811,21 @@
               "MemorizedList8": {
                 "type": "list",
                 "value": [
+                  {
+                    "__struct_id": 3,
+                    "Spell": {
+                      "type": "word",
+                      "value": 141
+                    },
+                    "SpellFlags": {
+                      "type": "byte",
+                      "value": 1
+                    },
+                    "SpellMetaMagic": {
+                      "type": "byte",
+                      "value": 0
+                    }
+                  },
                   {
                     "__struct_id": 3,
                     "Spell": {
@@ -1201,6 +1201,82 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "alisesrobe"
+              },
+              "xArmorPart_Belt": {
+                "type": "word",
+                "value": 0
+              },
+              "xArmorPart_LBice": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_LFArm": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_LFoot": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_LHand": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_LShin": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_LShou": {
+                "type": "word",
+                "value": 0
+              },
+              "xArmorPart_LThig": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_Neck": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_Pelvi": {
+                "type": "word",
+                "value": 114
+              },
+              "xArmorPart_RBice": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_RFArm": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_RFoot": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_RHand": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_Robe": {
+                "type": "word",
+                "value": 155
+              },
+              "xArmorPart_RShin": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_RShou": {
+                "type": "word",
+                "value": 0
+              },
+              "xArmorPart_RThig": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_Torso": {
+                "type": "word",
+                "value": 152
               },
               "XOrientation": {
                 "type": "float",
@@ -1664,6 +1740,10 @@
                 "type": "resref",
                 "value": "amonsring"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -1760,6 +1840,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_wambo001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 11
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 11
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 11
               },
               "XOrientation": {
                 "type": "float",
@@ -2453,6 +2545,83 @@
                 "type": "byte",
                 "value": 0
               }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
             }
           ]
         },
@@ -2508,25 +2677,101 @@
           "type": "byte",
           "value": 30
         },
+        "xAppearance_Head": {
+          "type": "word",
+          "value": 30
+        },
+        "xArmorPart_RFoot": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_Belt": {
+          "type": "word",
+          "value": 0
+        },
+        "xBodyPart_LBicep": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_LFArm": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_LFoot": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_LHand": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_LShin": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_LShoul": {
+          "type": "word",
+          "value": 0
+        },
+        "xBodyPart_LThigh": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_Neck": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_Pelvis": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_RBicep": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_RFArm": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_RHand": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_RShin": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_RShoul": {
+          "type": "word",
+          "value": 0
+        },
+        "xBodyPart_RThigh": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_Torso": {
+          "type": "word",
+          "value": 1
+        },
         "XOrientation": {
           "type": "float",
-          "value": -0.1951087862253189
+          "value": -0.1950999945402145
         },
         "XPosition": {
           "type": "float",
-          "value": 35.74821472167969
+          "value": 35.74819946289063
         },
         "YOrientation": {
           "type": "float",
-          "value": -0.980781614780426
+          "value": -0.9807839393615723
         },
         "YPosition": {
           "type": "float",
-          "value": 116.6867370605469
+          "value": 116.6866989135742
         },
         "ZPosition": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -2545,7 +2790,7 @@
         },
         "ChallengeRating": {
           "type": "float",
-          "value": 900.0
+          "value": 992.0
         },
         "ClassList": {
           "type": "list",
@@ -3202,21 +3447,6 @@
                     "__struct_id": 3,
                     "Spell": {
                       "type": "word",
-                      "value": 141
-                    },
-                    "SpellFlags": {
-                      "type": "byte",
-                      "value": 1
-                    },
-                    "SpellMetaMagic": {
-                      "type": "byte",
-                      "value": 0
-                    }
-                  },
-                  {
-                    "__struct_id": 3,
-                    "Spell": {
-                      "type": "word",
                       "value": 169
                     },
                     "SpellFlags": {
@@ -3233,6 +3463,21 @@
               "MemorizedList8": {
                 "type": "list",
                 "value": [
+                  {
+                    "__struct_id": 3,
+                    "Spell": {
+                      "type": "word",
+                      "value": 141
+                    },
+                    "SpellFlags": {
+                      "type": "byte",
+                      "value": 1
+                    },
+                    "SpellMetaMagic": {
+                      "type": "byte",
+                      "value": 0
+                    }
+                  },
                   {
                     "__struct_id": 3,
                     "Spell": {
@@ -3869,6 +4114,10 @@
                 "type": "resref",
                 "value": "amonsring"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -3965,6 +4214,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_wambo001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 11
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 11
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 11
               },
               "XOrientation": {
                 "type": "float",
@@ -4658,6 +4919,83 @@
                 "type": "byte",
                 "value": 0
               }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
             }
           ]
         },
@@ -4715,23 +5053,23 @@
         },
         "XOrientation": {
           "type": "float",
-          "value": 0.1467498987913132
+          "value": 0.146699994802475
         },
         "XPosition": {
           "type": "float",
-          "value": 34.24860382080078
+          "value": 34.24860000610352
         },
         "YOrientation": {
           "type": "float",
-          "value": -0.9891736507415772
+          "value": -0.989181399345398
         },
         "YPosition": {
           "type": "float",
-          "value": 116.7347259521484
+          "value": 116.7347030639648
         },
         "ZPosition": {
           "type": "float",
-          "value": -5.221962965151761e-006
+          "value": -0.0
         }
       },
       {
@@ -4750,7 +5088,7 @@
         },
         "ChallengeRating": {
           "type": "float",
-          "value": 148.0
+          "value": 160.0
         },
         "ClassList": {
           "type": "list",
@@ -4977,6 +5315,18 @@
                 "type": "resref",
                 "value": "lemuribolt"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 14
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 44
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 24
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -5014,7 +5364,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 1183359
+                "value": 0
               },
               "Cursed": {
                 "type": "byte",
@@ -5221,6 +5571,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "driderskin"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
               },
               "XOrientation": {
                 "type": "float",
@@ -5844,6 +6198,18 @@
                 "type": "resref",
                 "value": "lemuribolt"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 14
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 44
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 24
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -6043,6 +6409,18 @@
                 "type": "resref",
                 "value": "lemuribolt"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 14
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 44
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 24
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -6080,7 +6458,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 1358576
+                "value": 223202
               },
               "Cursed": {
                 "type": "byte",
@@ -6241,6 +6619,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "lemurigun"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 24
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 24
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 44
               },
               "XOrientation": {
                 "type": "float",
@@ -6565,6 +6955,83 @@
                 "type": "byte",
                 "value": 0
               }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
             }
           ]
         },
@@ -6626,7 +7093,7 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 37.71538925170898
+          "value": 37.71540069580078
         },
         "YOrientation": {
           "type": "float",
@@ -6634,11 +7101,11 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 112.4855880737305
+          "value": 112.4856033325195
         },
         "ZPosition": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -6657,7 +7124,7 @@
         },
         "ChallengeRating": {
           "type": "float",
-          "value": 148.0
+          "value": 160.0
         },
         "ClassList": {
           "type": "list",
@@ -6884,6 +7351,18 @@
                 "type": "resref",
                 "value": "lemuribolt"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 14
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 44
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 24
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -6921,7 +7400,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 1183359
+                "value": 0
               },
               "Cursed": {
                 "type": "byte",
@@ -7128,6 +7607,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "driderskin"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
               },
               "XOrientation": {
                 "type": "float",
@@ -7751,6 +8234,18 @@
                 "type": "resref",
                 "value": "lemuribolt"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 14
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 44
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 24
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -7950,6 +8445,18 @@
                 "type": "resref",
                 "value": "lemuribolt"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 14
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 44
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 24
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -7987,7 +8494,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 1358576
+                "value": 223202
               },
               "Cursed": {
                 "type": "byte",
@@ -8148,6 +8655,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "lemurigun"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 24
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 24
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 44
               },
               "XOrientation": {
                 "type": "float",
@@ -8472,6 +8991,83 @@
                 "type": "byte",
                 "value": 0
               }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
             }
           ]
         },
@@ -8533,7 +9129,7 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 31.56612014770508
+          "value": 31.56609916687012
         },
         "YOrientation": {
           "type": "float",
@@ -8541,11 +9137,11 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 112.3832397460938
+          "value": 112.3832015991211
         },
         "ZPosition": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -8564,7 +9160,7 @@
         },
         "ChallengeRating": {
           "type": "float",
-          "value": 160.0
+          "value": 162.0
         },
         "ClassList": {
           "type": "list",
@@ -8637,7 +9233,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 1358576
+                "value": 223202
               },
               "Cursed": {
                 "type": "byte",
@@ -8790,6 +9386,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "lemurigun"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 24
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 24
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 44
               },
               "XOrientation": {
                 "type": "float",
@@ -8982,6 +9590,18 @@
                 "type": "resref",
                 "value": "lemuribolt"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 14
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 44
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 24
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -9019,7 +9639,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 1183359
+                "value": 0
               },
               "Cursed": {
                 "type": "byte",
@@ -9226,6 +9846,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "driderskin"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
               },
               "XOrientation": {
                 "type": "float",
@@ -9849,6 +10473,18 @@
                 "type": "resref",
                 "value": "lemuribolt"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 14
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 44
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 24
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -10047,6 +10683,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "lemuribolt"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 14
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 44
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 24
               },
               "XOrientation": {
                 "type": "float",
@@ -10371,6 +11019,83 @@
                 "type": "byte",
                 "value": 0
               }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
             }
           ]
         },
@@ -10432,7 +11157,7 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 32.42148971557617
+          "value": 32.42150115966797
         },
         "YOrientation": {
           "type": "float",
@@ -10440,11 +11165,11 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 91.06694030761719
+          "value": 91.06690216064453
         },
         "ZPosition": {
           "type": "float",
-          "value": -9.5367431640625e-007
+          "value": -0.0
         }
       },
       {
@@ -10463,7 +11188,7 @@
         },
         "ChallengeRating": {
           "type": "float",
-          "value": 160.0
+          "value": 162.0
         },
         "ClassList": {
           "type": "list",
@@ -10536,7 +11261,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 1358576
+                "value": 223202
               },
               "Cursed": {
                 "type": "byte",
@@ -10689,6 +11414,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "lemurigun"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 24
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 24
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 44
               },
               "XOrientation": {
                 "type": "float",
@@ -10881,6 +11618,18 @@
                 "type": "resref",
                 "value": "lemuribolt"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 14
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 44
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 24
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -10918,7 +11667,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 1183359
+                "value": 0
               },
               "Cursed": {
                 "type": "byte",
@@ -11125,6 +11874,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "driderskin"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
               },
               "XOrientation": {
                 "type": "float",
@@ -11748,6 +12501,18 @@
                 "type": "resref",
                 "value": "lemuribolt"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 14
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 44
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 24
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -11946,6 +12711,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "lemuribolt"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 14
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 44
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 24
               },
               "XOrientation": {
                 "type": "float",
@@ -12270,6 +13047,83 @@
                 "type": "byte",
                 "value": 0
               }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
             }
           ]
         },
@@ -12331,7 +13185,7 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 37.34238433837891
+          "value": 37.34239959716797
         },
         "YOrientation": {
           "type": "float",
@@ -12339,7 +13193,7 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 91.10135650634766
+          "value": 91.10140228271484
         },
         "ZPosition": {
           "type": "float",
@@ -12379,7 +13233,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 1.748444162785745e-007
+          "value": 0.0
         },
         "BodyBag": {
           "type": "byte",
@@ -12580,15 +13434,15 @@
         },
         "X": {
           "type": "float",
-          "value": 31.66365814208984
+          "value": 31.66370010375977
         },
         "Y": {
           "type": "float",
-          "value": 113.7509689331055
+          "value": 113.7509994506836
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -12607,7 +13461,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": -3.141562938690186
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -12808,7 +13662,7 @@
         },
         "X": {
           "type": "float",
-          "value": 31.64301681518555
+          "value": 31.64299964904785
         },
         "Y": {
           "type": "float",
@@ -12816,7 +13670,7 @@
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-007
+          "value": 0.0
         }
       },
       {
@@ -12835,7 +13689,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 1.748444162785745e-007
+          "value": 0.0
         },
         "BodyBag": {
           "type": "byte",
@@ -13036,7 +13890,7 @@
         },
         "X": {
           "type": "float",
-          "value": 37.80781936645508
+          "value": 37.80780029296875
         },
         "Y": {
           "type": "float",
@@ -13044,7 +13898,7 @@
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -13063,7 +13917,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": -3.141562938690186
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -13264,15 +14118,15 @@
         },
         "X": {
           "type": "float",
-          "value": 37.78718185424805
+          "value": 37.78720092773438
         },
         "Y": {
           "type": "float",
-          "value": 111.3503341674805
+          "value": 111.3503036499023
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -13491,15 +14345,15 @@
         },
         "X": {
           "type": "float",
-          "value": 30.09580802917481
+          "value": 30.09580039978027
         },
         "Y": {
           "type": "float",
-          "value": 38.94588470458984
+          "value": 38.94589996337891
         },
         "Z": {
           "type": "float",
-          "value": 8.475540161132813
+          "value": 8.475500106811523
         }
       },
       {
@@ -13518,7 +14372,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141573429107666
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -13718,15 +14572,15 @@
         },
         "X": {
           "type": "float",
-          "value": 22.48775482177734
+          "value": 22.48780059814453
         },
         "Y": {
           "type": "float",
-          "value": 119.8085174560547
+          "value": 119.8085021972656
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -13745,7 +14599,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141573429107666
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -13949,11 +14803,11 @@
         },
         "Y": {
           "type": "float",
-          "value": 119.8120803833008
+          "value": 119.8121032714844
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -13972,7 +14826,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141573429107666
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -14172,15 +15026,15 @@
         },
         "X": {
           "type": "float",
-          "value": 47.15491485595703
+          "value": 47.15489959716797
         },
         "Y": {
           "type": "float",
-          "value": 119.7841415405273
+          "value": 119.7841033935547
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -14199,7 +15053,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141573429107666
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -14399,15 +15253,15 @@
         },
         "X": {
           "type": "float",
-          "value": 44.10887145996094
+          "value": 44.1088981628418
         },
         "Y": {
           "type": "float",
-          "value": 119.7841339111328
+          "value": 119.7841033935547
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -14426,7 +15280,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141573429107666
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -14626,15 +15480,15 @@
         },
         "X": {
           "type": "float",
-          "value": 28.55478477478027
+          "value": 28.55480003356934
         },
         "Y": {
           "type": "float",
-          "value": 119.8291778564453
+          "value": 119.8292007446289
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -14653,7 +15507,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141573429107666
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -14853,15 +15707,15 @@
         },
         "X": {
           "type": "float",
-          "value": 41.06203079223633
+          "value": 41.0620002746582
         },
         "Y": {
           "type": "float",
-          "value": 119.7824478149414
+          "value": 119.7824020385742
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -14880,7 +15734,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141573429107666
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -15108,7 +15962,7 @@
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -15127,7 +15981,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141573429107666
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -15347,15 +16201,15 @@
         },
         "X": {
           "type": "float",
-          "value": 38.09767913818359
+          "value": 38.09769821166992
         },
         "Y": {
           "type": "float",
-          "value": 119.9183959960938
+          "value": 119.9184036254883
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -15374,7 +16228,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141573429107666
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -15594,15 +16448,15 @@
         },
         "X": {
           "type": "float",
-          "value": 37.21066284179688
+          "value": 37.21070098876953
         },
         "Y": {
           "type": "float",
-          "value": 119.9292449951172
+          "value": 119.92919921875
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -15621,7 +16475,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141573429107666
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -15841,15 +16695,15 @@
         },
         "X": {
           "type": "float",
-          "value": 36.21147155761719
+          "value": 36.21149826049805
         },
         "Y": {
           "type": "float",
-          "value": 119.9292449951172
+          "value": 119.92919921875
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -15868,7 +16722,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141573429107666
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -16088,15 +16942,15 @@
         },
         "X": {
           "type": "float",
-          "value": 35.2183952331543
+          "value": 35.21839904785156
         },
         "Y": {
           "type": "float",
-          "value": 119.9345779418945
+          "value": 119.9346008300781
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -16115,7 +16969,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141573429107666
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -16335,15 +17189,15 @@
         },
         "X": {
           "type": "float",
-          "value": 34.26937484741211
+          "value": 34.26940155029297
         },
         "Y": {
           "type": "float",
-          "value": 119.9345703125
+          "value": 119.9346008300781
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-007
+          "value": 0.0
         }
       },
       {
@@ -16362,7 +17216,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141573429107666
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -16582,15 +17436,15 @@
         },
         "X": {
           "type": "float",
-          "value": 33.38235855102539
+          "value": 33.38240051269531
         },
         "Y": {
           "type": "float",
-          "value": 119.9454193115234
+          "value": 119.9453964233398
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -16609,7 +17463,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141573429107666
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -16829,15 +17683,15 @@
         },
         "X": {
           "type": "float",
-          "value": 32.3831672668457
+          "value": 32.38320159912109
         },
         "Y": {
           "type": "float",
-          "value": 119.9454193115234
+          "value": 119.9453964233398
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -16856,7 +17710,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141573429107666
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -17076,15 +17930,15 @@
         },
         "X": {
           "type": "float",
-          "value": 31.47901725769043
+          "value": 31.47900009155273
         },
         "Y": {
           "type": "float",
-          "value": 119.9438705444336
+          "value": 119.9439010620117
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -17103,7 +17957,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141573429107666
+          "value": -3.141585111618042
         },
         "BodyBag": {
           "type": "byte",
@@ -17323,15 +18177,15 @@
         },
         "X": {
           "type": "float",
-          "value": 30.47982597351074
+          "value": 30.47979927062988
         },
         "Y": {
           "type": "float",
-          "value": 119.9438705444336
+          "value": 119.9439010620117
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0
         }
       },
       {
@@ -17550,15 +18404,15 @@
         },
         "X": {
           "type": "float",
-          "value": 30.46658706665039
+          "value": 30.46660041809082
         },
         "Y": {
           "type": "float",
-          "value": 119.9501876831055
+          "value": 119.9502029418945
         },
         "Z": {
           "type": "float",
-          "value": 1.000009298324585
+          "value": 1.0
         }
       },
       {
@@ -17777,15 +18631,15 @@
         },
         "X": {
           "type": "float",
-          "value": 31.47879791259766
+          "value": 31.47879981994629
         },
         "Y": {
           "type": "float",
-          "value": 119.9501800537109
+          "value": 119.9502029418945
         },
         "Z": {
           "type": "float",
-          "value": 1.000008940696716
+          "value": 1.0
         }
       },
       {
@@ -18004,15 +18858,15 @@
         },
         "X": {
           "type": "float",
-          "value": 32.33917999267578
+          "value": 32.33919906616211
         },
         "Y": {
           "type": "float",
-          "value": 119.8995742797852
+          "value": 119.8995971679688
         },
         "Z": {
           "type": "float",
-          "value": 1.000009298324585
+          "value": 1.0
         }
       },
       {
@@ -18231,15 +19085,15 @@
         },
         "X": {
           "type": "float",
-          "value": 33.35138702392578
+          "value": 33.35139846801758
         },
         "Y": {
           "type": "float",
-          "value": 119.9248886108398
+          "value": 119.9248962402344
         },
         "Z": {
           "type": "float",
-          "value": 1.000009536743164
+          "value": 1.0
         }
       },
       {
@@ -18458,15 +19312,15 @@
         },
         "X": {
           "type": "float",
-          "value": 34.25142669677734
+          "value": 34.25139999389648
         },
         "Y": {
           "type": "float",
-          "value": 119.922492980957
+          "value": 119.9225006103516
         },
         "Z": {
           "type": "float",
-          "value": 1.000001192092896
+          "value": 1.0
         }
       },
       {
@@ -18685,15 +19539,15 @@
         },
         "X": {
           "type": "float",
-          "value": 35.13711166381836
+          "value": 35.13710021972656
         },
         "Y": {
           "type": "float",
-          "value": 119.8971862792969
+          "value": 119.8972015380859
         },
         "Z": {
           "type": "float",
-          "value": 1.000008940696716
+          "value": 1.0
         }
       },
       {
@@ -18912,15 +19766,15 @@
         },
         "X": {
           "type": "float",
-          "value": 36.17462921142578
+          "value": 36.17459869384766
         },
         "Y": {
           "type": "float",
-          "value": 119.8718795776367
+          "value": 119.8719024658203
         },
         "Z": {
           "type": "float",
-          "value": 1.000009655952454
+          "value": 1.0
         }
       },
       {
@@ -19139,15 +19993,15 @@
         },
         "X": {
           "type": "float",
-          "value": 37.16153335571289
+          "value": 37.1614990234375
         },
         "Y": {
           "type": "float",
-          "value": 119.8718795776367
+          "value": 119.8719024658203
         },
         "Z": {
           "type": "float",
-          "value": 1.000009655952454
+          "value": 1.0
         }
       },
       {
@@ -19366,15 +20220,15 @@
         },
         "X": {
           "type": "float",
-          "value": 38.06157302856445
+          "value": 38.06159973144531
         },
         "Y": {
           "type": "float",
-          "value": 119.8465728759766
+          "value": 119.8466033935547
         },
         "Z": {
           "type": "float",
-          "value": 1.000009536743164
+          "value": 1.0
         }
       },
       {
@@ -19593,15 +20447,15 @@
         },
         "X": {
           "type": "float",
-          "value": 39.04847717285156
+          "value": 39.04850006103516
         },
         "Y": {
           "type": "float",
-          "value": 119.8718795776367
+          "value": 119.8719024658203
         },
         "Z": {
           "type": "float",
-          "value": 1.000009894371033
+          "value": 1.0
         }
       },
       {
@@ -19821,15 +20675,15 @@
         },
         "X": {
           "type": "float",
-          "value": 34.93503189086914
+          "value": 34.93500137329102
         },
         "Y": {
           "type": "float",
-          "value": 104.8949813842773
+          "value": 104.8949966430664
         },
         "Z": {
           "type": "float",
-          "value": 0.6100025177001953
+          "value": 0.6100000143051148
         }
       }
     ]
@@ -19891,11 +20745,11 @@
         },
         "XOrientation": {
           "type": "float",
-          "value": -2.065499393211212e-005
+          "value": -0.0
         },
         "XPosition": {
           "type": "float",
-          "value": 35.14032745361328
+          "value": 35.14030075073242
         },
         "YOrientation": {
           "type": "float",
@@ -19903,11 +20757,11 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 101.8197174072266
+          "value": 101.8197021484375
         },
         "ZPosition": {
           "type": "float",
-          "value": 0.4243293404579163
+          "value": 0.4242999851703644
         }
       }
     ]
