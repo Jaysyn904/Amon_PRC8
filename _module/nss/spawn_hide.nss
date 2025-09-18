@@ -257,4 +257,6 @@ void main()
     //SetListenPattern(OBJECT_SELF, "**", 20600); //listen to all text
     //SetLocalInt(OBJECT_SELF, "hls_Listening", 1); //listen to all text
     //DMFI CODE ADDITIONS END HERE
+	
+	ExecuteScript("prc_npc_spawn", OBJECT_SELF);
 }
