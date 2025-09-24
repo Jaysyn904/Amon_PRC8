@@ -2,6 +2,6 @@
 #include "thes_inc"
 void main()
 {
-MassBountyTurnIn(GetPCSpeaker(), "WildlingScalp", 50, 50);
+MassBountyTurnIn(GetPCSpeaker(), "WildlingScalp", 50, 100);
 }
 

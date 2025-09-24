@@ -38,5 +38,8 @@ void main()
        CreateItemOnObject("bloodstone", OBJECT_SELF, 1);
     }
   else{}
+
+ExecuteScript("prc_npc_death", OBJECT_SELF);
+ExecuteScript("prc_pwondeath", OBJECT_SELF);
 }
 

@@ -3,6 +3,6 @@
 void main()
 
 {
-MassBountyTurnIn(GetPCSpeaker(), "GatorSkin", 100, 100);
+MassBountyTurnIn(GetPCSpeaker(), "GatorSkin", 100, 400);
 }
 

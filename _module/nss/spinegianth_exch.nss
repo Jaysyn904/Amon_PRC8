@@ -2,6 +2,6 @@
 #include "thes_inc"
 void main()
 {
-MassBountyTurnIn(GetPCSpeaker(), "SpineGiantHand", 200, 200);
+MassBountyTurnIn(GetPCSpeaker(), "SpineGiantHand", 200, 600);
 }
 

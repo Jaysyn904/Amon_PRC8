@@ -2,6 +2,6 @@
 #include "thes_inc"
 void main()
 {
-MassBountyTurnIn(GetPCSpeaker(), "GlacierBearSkin2", 100, 100);
+MassBountyTurnIn(GetPCSpeaker(), "GlacierBearSkin2", 100, 600);
 }
 

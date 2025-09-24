@@ -29,12 +29,12 @@ void main()
          }
      }
 
-    if (GetIsPC(oPC))
+/*    if (GetIsPC(oPC))
         {
             if (GetStringLeft(sItemGained, 9) == "kelobject")
                 {
                     DestroyObject(oItem);
                 }
 
-        }
+        } */
 }

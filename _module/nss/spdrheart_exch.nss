@@ -2,6 +2,6 @@
 #include "thes_inc"
 void main()
 {
-MassBountyTurnIn(GetPCSpeaker(), "SpiderHeart", 60, 60);
+MassBountyTurnIn(GetPCSpeaker(), "SpiderHeart", 60, 240);
 }
 

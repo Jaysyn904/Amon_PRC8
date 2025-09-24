@@ -2,6 +2,6 @@
 #include "thes_inc"
 void main()
 {
-MassBountyTurnIn(GetPCSpeaker(), "BisonMeat", 40, 40);
+MassBountyTurnIn(GetPCSpeaker(), "BisonMeat", 40, 120);
 }
 

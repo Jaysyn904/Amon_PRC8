@@ -11,7 +11,7 @@ void main()
 
         AdjustReputation(oPartyMember, oTarget1, 200);
         GiveXPToCreature(oPartyMember, 1000);
-        GiveGoldToCreature(oPartyMember, 1000);
+        GiveGoldToCreature(oPartyMember, 10000);
         ExecuteScript("lootgems", oPartyMember);
         ExecuteScript("lootgems", oPartyMember);
 

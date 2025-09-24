@@ -2,7 +2,7 @@
 
 void main()
 {
-MassBountyTurnIn(GetPCSpeaker(), "HeijanPine", 50, 100);
+MassBountyTurnIn(GetPCSpeaker(), "HeijanPine", 50, 150);
 }
 
 

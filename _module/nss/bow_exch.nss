@@ -14,7 +14,7 @@
 void main()
 {
     GiveXPToCreature(GetPCSpeaker(), 100);
-    GiveGoldToCreature(GetPCSpeaker(), 100);
+    GiveGoldToCreature(GetPCSpeaker(), 300);
         object oItemToTake1;
         oItemToTake1 = GetItemPossessedBy(GetPCSpeaker(), "1Shortbow");
         DestroyObject(oItemToTake1);

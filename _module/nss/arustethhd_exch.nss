@@ -2,6 +2,6 @@
 #include "thes_inc"
 void main()
 {
-MassBountyTurnIn(GetPCSpeaker(), "ArustethHead", 75, 75);
+MassBountyTurnIn(GetPCSpeaker(), "ArustethHead", 100, 400);
 }
 

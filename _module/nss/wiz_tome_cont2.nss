@@ -16,4 +16,8 @@ ExecuteScript ("wizlevel2", OBJECT_SELF);
 ExecuteScript ("wizlevel2", OBJECT_SELF);
 ExecuteScript ("wizlevel2", OBJECT_SELF);
 }
+
+ExecuteScript("uberloot", OBJECT_SELF);
+ExecuteScript("prc_npc_death", OBJECT_SELF);
+ExecuteScript("prc_pwondeath", OBJECT_SELF);
 }
