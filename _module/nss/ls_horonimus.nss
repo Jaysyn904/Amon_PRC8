@@ -6,6 +6,7 @@ void main()
 {
 
  ExecuteScript ("uberloot", OBJECT_SELF);
+ CreateItemOnObject("DragonsBlood", OBJECT_SELF, 1);
 
   int nDiceRoll = d100(1);
   if(nDiceRoll <= 10)
@@ -21,6 +22,6 @@ void main()
     CreateItemOnObject("Horonimus3", OBJECT_SELF, 1);
     }
 ExecuteScript("prc_npc_death", OBJECT_SELF);
-ExecuteScript("prc_pwondeath", OBJECT_SELF);	
+ExecuteScript("prc_pwondeath", OBJECT_SELF);
     }
 
