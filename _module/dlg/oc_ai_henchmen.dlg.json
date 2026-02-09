@@ -56,7 +56,50 @@
               },
               "ConditionParams": {
                 "type": "list",
-                "value": []
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "Key": {
+                      "type": "cexostring",
+                      "value": "nTRUE"
+                    },
+                    "Value": {
+                      "type": "cexostring",
+                      "value": "0"
+                    }
+                  }
+                ]
+              },
+              "Index": {
+                "type": "dword",
+                "value": 248
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": "0c_if_scout"
+              },
+              "ConditionParams": {
+                "type": "list",
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "Key": {
+                      "type": "cexostring",
+                      "value": "nTRUE"
+                    },
+                    "Value": {
+                      "type": "cexostring",
+                      "value": "1"
+                    }
+                  }
+                ]
               },
               "Index": {
                 "type": "dword",
@@ -68,7 +111,7 @@
               }
             },
             {
-              "__struct_id": 1,
+              "__struct_id": 2,
               "Active": {
                 "type": "resref",
                 "value": "0c_if_identify"
@@ -87,7 +130,7 @@
               }
             },
             {
-              "__struct_id": 2,
+              "__struct_id": 3,
               "Active": {
                 "type": "resref",
                 "value": "0c_if_open_inven"
@@ -106,7 +149,7 @@
               }
             },
             {
-              "__struct_id": 3,
+              "__struct_id": 4,
               "Active": {
                 "type": "resref",
                 "value": ""
@@ -125,7 +168,7 @@
               }
             },
             {
-              "__struct_id": 4,
+              "__struct_id": 5,
               "Active": {
                 "type": "resref",
                 "value": "0c_if_has_class"
@@ -193,103 +236,6 @@
               "Index": {
                 "type": "dword",
                 "value": 191
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 5,
-              "Active": {
-                "type": "resref",
-                "value": "0c_if_has_class"
-              },
-              "ConditionParams": {
-                "type": "list",
-                "value": [
-                  {
-                    "__struct_id": 0,
-                    "Key": {
-                      "type": "cexostring",
-                      "value": "nClass1"
-                    },
-                    "Value": {
-                      "type": "cexostring",
-                      "value": "1"
-                    }
-                  },
-                  {
-                    "__struct_id": 1,
-                    "Key": {
-                      "type": "cexostring",
-                      "value": "nClass2"
-                    },
-                    "Value": {
-                      "type": "cexostring",
-                      "value": "2"
-                    }
-                  },
-                  {
-                    "__struct_id": 2,
-                    "Key": {
-                      "type": "cexostring",
-                      "value": "nClass3"
-                    },
-                    "Value": {
-                      "type": "cexostring",
-                      "value": "3"
-                    }
-                  },
-                  {
-                    "__struct_id": 3,
-                    "Key": {
-                      "type": "cexostring",
-                      "value": "nClass4"
-                    },
-                    "Value": {
-                      "type": "cexostring",
-                      "value": "9"
-                    }
-                  },
-                  {
-                    "__struct_id": 4,
-                    "Key": {
-                      "type": "cexostring",
-                      "value": "nClass5"
-                    },
-                    "Value": {
-                      "type": "cexostring",
-                      "value": "10"
-                    }
-                  },
-                  {
-                    "__struct_id": 5,
-                    "Key": {
-                      "type": "cexostring",
-                      "value": "nClass6"
-                    },
-                    "Value": {
-                      "type": "cexostring",
-                      "value": "47"
-                    }
-                  },
-                  {
-                    "__struct_id": 6,
-                    "Key": {
-                      "type": "cexostring",
-                      "value": "nClass7"
-                    },
-                    "Value": {
-                      "type": "cexostring",
-                      "value": "48"
-                    }
-                  }
-                ]
-              },
-              "Index": {
-                "type": "dword",
-                "value": 109
               },
               "IsChild": {
                 "type": "byte",
@@ -386,7 +332,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 77
+                "value": 109
               },
               "IsChild": {
                 "type": "byte",
@@ -395,6 +341,103 @@
             },
             {
               "__struct_id": 7,
+              "Active": {
+                "type": "resref",
+                "value": "0c_if_has_class"
+              },
+              "ConditionParams": {
+                "type": "list",
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "Key": {
+                      "type": "cexostring",
+                      "value": "nClass1"
+                    },
+                    "Value": {
+                      "type": "cexostring",
+                      "value": "1"
+                    }
+                  },
+                  {
+                    "__struct_id": 1,
+                    "Key": {
+                      "type": "cexostring",
+                      "value": "nClass2"
+                    },
+                    "Value": {
+                      "type": "cexostring",
+                      "value": "2"
+                    }
+                  },
+                  {
+                    "__struct_id": 2,
+                    "Key": {
+                      "type": "cexostring",
+                      "value": "nClass3"
+                    },
+                    "Value": {
+                      "type": "cexostring",
+                      "value": "3"
+                    }
+                  },
+                  {
+                    "__struct_id": 3,
+                    "Key": {
+                      "type": "cexostring",
+                      "value": "nClass4"
+                    },
+                    "Value": {
+                      "type": "cexostring",
+                      "value": "9"
+                    }
+                  },
+                  {
+                    "__struct_id": 4,
+                    "Key": {
+                      "type": "cexostring",
+                      "value": "nClass5"
+                    },
+                    "Value": {
+                      "type": "cexostring",
+                      "value": "10"
+                    }
+                  },
+                  {
+                    "__struct_id": 5,
+                    "Key": {
+                      "type": "cexostring",
+                      "value": "nClass6"
+                    },
+                    "Value": {
+                      "type": "cexostring",
+                      "value": "47"
+                    }
+                  },
+                  {
+                    "__struct_id": 6,
+                    "Key": {
+                      "type": "cexostring",
+                      "value": "nClass7"
+                    },
+                    "Value": {
+                      "type": "cexostring",
+                      "value": "48"
+                    }
+                  }
+                ]
+              },
+              "Index": {
+                "type": "dword",
+                "value": 77
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 8,
               "Active": {
                 "type": "resref",
                 "value": "0c_if_has_class"
@@ -502,7 +545,7 @@
               }
             },
             {
-              "__struct_id": 8,
+              "__struct_id": 9,
               "Active": {
                 "type": "resref",
                 "value": ""
@@ -521,7 +564,7 @@
               }
             },
             {
-              "__struct_id": 9,
+              "__struct_id": 10,
               "Active": {
                 "type": "resref",
                 "value": ""
@@ -540,7 +583,7 @@
               }
             },
             {
-              "__struct_id": 10,
+              "__struct_id": 11,
               "Active": {
                 "type": "resref",
                 "value": "0c_if_hen_leave"
@@ -559,7 +602,7 @@
               }
             },
             {
-              "__struct_id": 11,
+              "__struct_id": 12,
               "Active": {
                 "type": "resref",
                 "value": "0c_if_convo"
@@ -578,7 +621,7 @@
               }
             },
             {
-              "__struct_id": 12,
+              "__struct_id": 13,
               "Active": {
                 "type": "resref",
                 "value": ""
@@ -6591,7 +6634,19 @@
         "__struct_id": 20,
         "ActionParams": {
           "type": "list",
-          "value": []
+          "value": [
+            {
+              "__struct_id": 0,
+              "Key": {
+                "type": "cexostring",
+                "value": "sAction"
+              },
+              "Value": {
+                "type": "cexostring",
+                "value": "GetHenchTokens"
+              }
+            }
+          ]
         },
         "Animation": {
           "type": "dword",
@@ -6696,11 +6751,23 @@
               "__struct_id": 4,
               "Active": {
                 "type": "resref",
-                "value": "x2_d1_hashench1"
+                "value": "0c_if_hen_target"
               },
               "ConditionParams": {
                 "type": "list",
-                "value": []
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "Key": {
+                      "type": "cexostring",
+                      "value": "nTarget"
+                    },
+                    "Value": {
+                      "type": "cexostring",
+                      "value": "3"
+                    }
+                  }
+                ]
               },
               "Index": {
                 "type": "dword",
@@ -6715,11 +6782,23 @@
               "__struct_id": 5,
               "Active": {
                 "type": "resref",
-                "value": "x2_d1_hashench2"
+                "value": "0c_if_hen_target"
               },
               "ConditionParams": {
                 "type": "list",
-                "value": []
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "Key": {
+                      "type": "cexostring",
+                      "value": "nTarget"
+                    },
+                    "Value": {
+                      "type": "cexostring",
+                      "value": "4"
+                    }
+                  }
+                ]
               },
               "Index": {
                 "type": "dword",
@@ -6734,11 +6813,23 @@
               "__struct_id": 6,
               "Active": {
                 "type": "resref",
-                "value": "x2_d1_hashench3"
+                "value": "0c_if_hen_target"
               },
               "ConditionParams": {
                 "type": "list",
-                "value": []
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "Key": {
+                      "type": "cexostring",
+                      "value": "nTarget"
+                    },
+                    "Value": {
+                      "type": "cexostring",
+                      "value": "5"
+                    }
+                  }
+                ]
               },
               "Index": {
                 "type": "dword",
@@ -6753,11 +6844,23 @@
               "__struct_id": 7,
               "Active": {
                 "type": "resref",
-                "value": "x2_d1_hashench4"
+                "value": "0c_if_hen_target"
               },
               "ConditionParams": {
                 "type": "list",
-                "value": []
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "Key": {
+                      "type": "cexostring",
+                      "value": "nTarget"
+                    },
+                    "Value": {
+                      "type": "cexostring",
+                      "value": "6"
+                    }
+                  }
+                ]
               },
               "Index": {
                 "type": "dword",
@@ -6795,7 +6898,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "x2_d1_gentags"
+          "value": "0c_assoc_actions"
         },
         "Sound": {
           "type": "resref",
@@ -8532,6 +8635,55 @@
         },
         "Animation": {
           "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 0
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": []
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": ""
+          }
+        }
+      },
+      {
+        "__struct_id": 29,
+        "ActionParams": {
+          "type": "list",
+          "value": []
+        },
+        "Animation": {
+          "type": "dword",
           "value": 29
         },
         "AnimLoop": {
@@ -8565,7 +8717,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 249
+                "value": 250
               },
               "IsChild": {
                 "type": "byte",
@@ -8584,7 +8736,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 248
+                "value": 249
               },
               "IsChild": {
                 "type": "byte",
@@ -8616,7 +8768,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 1148
+    "value": 1152
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -27034,12 +27186,69 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "I would like you to scout the area."
+            "0": "Would you stop patroling ahead."
           }
         }
       },
       {
         "__struct_id": 248,
+        "ActionParams": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Key": {
+                "type": "cexostring",
+                "value": "sAction"
+              },
+              "Value": {
+                "type": "cexostring",
+                "value": "Scout"
+              }
+            }
+          ]
+        },
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "0c_assoc_actions"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "I would like you to patrol ahead."
+          }
+        }
+      },
+      {
+        "__struct_id": 249,
         "ActionParams": {
           "type": "list",
           "value": []
@@ -27084,7 +27293,7 @@
         }
       },
       {
-        "__struct_id": 249,
+        "__struct_id": 250,
         "ActionParams": {
           "type": "list",
           "value": []
@@ -27141,7 +27350,46 @@
         },
         "ConditionParams": {
           "type": "list",
-          "value": []
+          "value": [
+            {
+              "__struct_id": 0,
+              "Key": {
+                "type": "cexostring",
+                "value": "sInput"
+              },
+              "Value": {
+                "type": "cexostring",
+                "value": "Can_Hire_Henchman"
+              }
+            }
+          ]
+        },
+        "Index": {
+          "type": "dword",
+          "value": 29
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Active": {
+          "type": "resref",
+          "value": "0c_if_not_master"
+        },
+        "ConditionParams": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Key": {
+                "type": "cexostring",
+                "value": "sInput"
+              },
+              "Value": {
+                "type": "cexostring",
+                "value": "Cannot_Hire_Henchman"
+              }
+            }
+          ]
         },
         "Index": {
           "type": "dword",
@@ -27149,7 +27397,7 @@
         }
       },
       {
-        "__struct_id": 1,
+        "__struct_id": 2,
         "Active": {
           "type": "resref",
           "value": "0c_if_ass_convo"

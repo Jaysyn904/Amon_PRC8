@@ -4616,7 +4616,7 @@
   },
   "Mod_Entry_Dir_X": {
     "type": "float",
-    "value": 0.1224000006914139
+    "value": 0.12240000069141388
   },
   "Mod_Entry_Dir_Y": {
     "type": "float",
@@ -4650,6 +4650,13 @@
         "Mod_Hak": {
           "type": "cexostring",
           "value": "peps_prc8"
+        }
+      },
+      {
+        "__struct_id": 8,
+        "Mod_Hak": {
+          "type": "cexostring",
+          "value": "prcx_shims"
         }
       },
       {
@@ -5368,6 +5375,36 @@
         "Name": {
           "type": "cexostring",
           "value": "PRC_BIOWARE_INVISIBILITY"
+        },
+        "Type": {
+          "type": "dword",
+          "value": 1
+        },
+        "Value": {
+          "type": "int",
+          "value": 1
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Name": {
+          "type": "cexostring",
+          "value": "PRC_CRAFTING_ARBITRARY"
+        },
+        "Type": {
+          "type": "dword",
+          "value": 1
+        },
+        "Value": {
+          "type": "int",
+          "value": 1
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Name": {
+          "type": "cexostring",
+          "value": "PRC_PRCX_ENABLED"
         },
         "Type": {
           "type": "dword",

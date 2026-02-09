@@ -61,7 +61,7 @@ if ((GetLocalInt(OBJECT_SELF, "CT_IN_PROGRESS_FIX") != 1) &&
     int iObjectType;
 
     int iObjectsDestroyed = 0;
-    int iObjectsToDestroy = 20;  /* adjust as desired */
+    int iObjectsToDestroy = 50;  /* adjust as desired */
     int iNow = (GetCalendarMonth()*10000) + (GetCalendarDay()*100) + GetTimeHour();
     int iAreaDestructTime = iNow + 2;  /* destroy items in 'n' game hours from now */
 

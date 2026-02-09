@@ -12,8 +12,8 @@ void ai_MonsterCommands(object oCreature, object oSpeaker, int nMatch);
 void main()
 {
     object oCreature = OBJECT_SELF;
-    //:: Disabled for World of Amon
-	//ExecuteScript("prc_npc_conv", oCreature);
+    object oLastSpeaker = GetLastSpeaker();
+    ExecuteScript("prc_npc_conv", oCreature);
     if(AI_DEBUG) ai_Debug("nw_c2_default4", "15", GetName(oCreature) + " listens " +
                  IntToString(GetListenPatternNumber()) + " to " + GetName(GetLastSpeaker()) + "." +
                  " AI_AM_I_SEARCHING: " + IntToString(GetLocalInt(oCreature, AI_AM_I_SEARCHING)));
@@ -23,7 +23,7 @@ void main()
         ai_DoMonsterCombatRound(oCreature);
         return;
     }
-    object oLastSpeaker = GetLastSpeaker();
+    //object oLastSpeaker = GetLastSpeaker();
     int nMatch = GetListenPatternNumber();
     if(nMatch != -1)
     {

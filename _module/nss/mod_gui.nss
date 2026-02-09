@@ -2,7 +2,8 @@
 
 void main()
 {
-    object oPlayer = GetLastGuiEventPlayer();
+    ExecuteScript("prc_onplayergui");
+	object oPlayer = GetLastGuiEventPlayer();
     int nType = GetLastGuiEventType();
     object oTarget = GetLastGuiEventObject();
     int nValue = GetLastGuiEventInteger();

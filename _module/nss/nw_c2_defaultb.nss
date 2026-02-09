@@ -10,8 +10,7 @@
 void main()
 {
     object oCreature = OBJECT_SELF;
-    //:: Disabled for World of Amon
-	//ExecuteScript("prc_npc_spellat", oCreature);
+    ExecuteScript("prc_npc_spellat", oCreature);
     object oCaster = GetLastSpellCaster();
     SetLocalObject(oCaster, AI_ATTACKED_SPELL, oCreature);
     if(ai_Disabled(oCreature)) return;

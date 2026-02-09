@@ -9,8 +9,7 @@
 void main()
 {
     object oCreature = OBJECT_SELF;
-    //:: Disabled for World of Amon
-	//ExecuteScript("prc_npc_blocked", oCreature);
+    ExecuteScript("prc_npc_blocked", oCreature);
     // This actually gets either a Creature or Door that is blocking OBJECT_SELF.
     object oObject = GetBlockingDoor();
     if(AI_DEBUG) ai_Debug("nw_c2_defaulte", "14", GetName(oCreature) + " is being blocked by " + GetName(oObject));

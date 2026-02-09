@@ -13,9 +13,7 @@
 void main()
 {
     object oCreature = OBJECT_SELF;
-    //:: Disabled for World of Amon
     ExecuteScript("prc_npc_damaged", oCreature);
-
     // Send the user-defined event signal
     if(GetSpawnInCondition(NW_FLAG_DAMAGED_EVENT))
     {

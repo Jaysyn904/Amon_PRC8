@@ -11,8 +11,7 @@
 void main()
 {
     object oCreature = OBJECT_SELF;
-    //:: Disabled for World of Amon
-	//:: ExecuteScript("prc_npc_disturb", oCreature);
+    ExecuteScript("prc_npc_disturb", oCreature);
     if(AI_DEBUG) ai_Debug("nw_c2_default8", "13", GetName(oCreature) + " is been disturbed!");
     // We do nothing at the moment... lets not mess up our factions ok?
     // This should be defined by the server admins and is commented out.
